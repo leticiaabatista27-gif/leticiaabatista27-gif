@@ -1,4 +1,4 @@
-Oii! Tudo bem?? Eu sou a Letícia B.🫧
+Oii! Tudo bem?? Eu sou a Letícia B.
 
  Seja bem-vindo(a) ao meu GitHub!
 
